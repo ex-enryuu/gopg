@@ -10,9 +10,9 @@ import (
 	"strings"
 	"text/template"
 
-	cnst "gopg/constants"
-	"gopg/generator/model"
-	tmpl "gopg/templates"
+	cnst "github.com/ex-enryuu/gopg/constants"
+	"github.com/ex-enryuu/gopg/generator/model"
+	tmpl "github.com/ex-enryuu/gopg/templates"
 )
 
 func GenerateProject(cfg model.ProjectConfig) error {

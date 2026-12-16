@@ -6,9 +6,9 @@ import (
 	"runtime"
 	"strings"
 
-	"gopg/constants"
-	"gopg/generator"
-	"gopg/generator/model"
+	"github.com/ex-enryuu/gopg/constants"
+	"github.com/ex-enryuu/gopg/generator"
+	"github.com/ex-enryuu/gopg/generator/model"
 )
 
 var errProjectNameRequired = errors.New(constants.MsgProjectNameRequired)

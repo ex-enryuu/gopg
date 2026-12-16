@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"os"
 
-	"gopg/cmd"
+	"github.com/ex-enryuu/gopg/cmd"
 )
 
 func main() {

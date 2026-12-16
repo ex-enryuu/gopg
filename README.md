@@ -1,20 +1,25 @@
-# go project generator
+# gopg (go project generator)
 
 tool CLI sederhana untuk membuat kerangka project backend Go
 
 ## Instalasi
 
-Clone repository, lalu install program nya :
+Install langsung dari GitHub:
 ```bash
-git clone https://github.com/ex-enryuu/go-project-generator.git
-cd go-project-generator
+go install github.com/ex-enryuu/gopg@latest
+```
+
+Atau clone repository, lalu install program nya :
+```bash
+git clone https://github.com/ex-enryuu/gopg.git
+cd gopg
 go install
 ```
 
-`go install` menaruh program di folder bin milik Go (biasanya di `%USSERPROFILE%\go\bin` di Windows), pastikan `PATH` folder nya sudah ada di Environment Variables
+`go install` menaruh program di folder bin milik Go (biasanya di `%USERPROFILE%\go\bin` di Windows), pastikan `PATH` folder nya sudah ada di Environment Variables
 
 ## Cara Pakai
-Pindah ke `PATH` tempat project ingin dibuat, lalu jalankan : 
+Pindah ke folder tempat project ingin dibuat, lalu jalankan : 
 ```bash
 gopg init <nama-project>
 ```
