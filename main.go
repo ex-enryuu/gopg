@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"os"
 
-	"crud-generator/cmd"
+	"gopg/cmd"
 )
 
 func main() {

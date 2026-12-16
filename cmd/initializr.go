@@ -6,9 +6,9 @@ import (
 	"runtime"
 	"strings"
 
-	"crud-generator/constants"
-	"crud-generator/generator"
-	"crud-generator/generator/model"
+	"gopg/constants"
+	"gopg/generator"
+	"gopg/generator/model"
 )
 
 var errProjectNameRequired = errors.New(constants.MsgProjectNameRequired)

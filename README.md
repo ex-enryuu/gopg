@@ -16,11 +16,11 @@ go install
 ## Cara Pakai
 Pindah ke `PATH` tempat project ingin dibuat, lalu jalankan : 
 ```bash
-crud-generator init <nama-project>
+gopg init <nama-project>
 ```
 Contoh :
 ```bash
-crud-generator init be-example
+gopg init be-example
 ```
 
 ## Project yang dihasilkan

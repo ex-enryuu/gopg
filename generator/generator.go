@@ -10,9 +10,9 @@ import (
 	"strings"
 	"text/template"
 
-	cnst "crud-generator/constants"
-	"crud-generator/generator/model"
-	tmpl "crud-generator/templates"
+	cnst "gopg/constants"
+	"gopg/generator/model"
+	tmpl "gopg/templates"
 )
 
 func GenerateProject(cfg model.ProjectConfig) error {
