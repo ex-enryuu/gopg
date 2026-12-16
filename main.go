@@ -2,18 +2,30 @@ package main
 
 import (
 	"fmt"
+	"io/fs"
 	"os"
 
-	cmd "crud-generator/cmd"
+	"crud-generator/cmd"
+	tmpl "crud-generator/templates"
 )
 
 func main() {
+	var err error
+
+	entries, err := fs.ReadDir(tmpl.FS, "project")
+	if err != nil {
+		fmt.Println("error:", err)
+		return
+	}
+
+	for _, entry := range entries {
+		fmt.Println(entry.Name())
+	}
+
 	if len(os.Args) < 2 {
 		printUsage()
 		os.Exit(1)
 	}
-
-	var err error
 
 	switch os.Args[1] {
 	case "init":

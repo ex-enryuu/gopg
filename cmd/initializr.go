@@ -3,6 +3,7 @@ package cmd
 import (
 	"errors"
 	"fmt"
+	"runtime"
 	"strings"
 
 	"crud-generator/constants"
@@ -23,7 +24,8 @@ func RunInit(args []string) error {
 	}
 
 	cfg := model.ProjectConfig{
-		Name: name,
+		Name:      name,
+		GoVersion: strings.TrimPrefix(runtime.Version(), "go"),
 	}
 
 	if err := generator.GenerateProject(cfg); err != nil {

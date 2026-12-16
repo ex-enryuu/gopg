@@ -1,5 +1,6 @@
 package model
 
 type ProjectConfig struct {
-	Name string
+	Name      string
+	GoVersion string
 }
