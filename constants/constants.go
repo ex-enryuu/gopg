@@ -7,5 +7,5 @@ const (
 
 // Error Message
 const (
-	MsgProjectNameRequired = "project name is required, example: crudgen init be-service name"
+	MsgProjectNameRequired = "project name is required, example: gopg init be-example"
 )

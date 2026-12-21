@@ -6,12 +6,12 @@ import (
 	"runtime"
 	"strings"
 
-	"github.com/ex-enryuu/gopg/constants"
-	"github.com/ex-enryuu/gopg/generator"
-	"github.com/ex-enryuu/gopg/generator/model"
+	cons "github.com/ex-enryuu/gopg/constants"
+	gene "github.com/ex-enryuu/gopg/generator"
+	modl "github.com/ex-enryuu/gopg/model"
 )
 
-var errProjectNameRequired = errors.New(constants.MsgProjectNameRequired)
+var errProjectNameRequired = errors.New(cons.MsgProjectNameRequired)
 
 func RunInit(args []string) error {
 	// Check name in command line after init
@@ -23,12 +23,12 @@ func RunInit(args []string) error {
 		return errProjectNameRequired
 	}
 
-	cfg := model.ProjectConfig{
+	cfg := modl.ProjectConfig{
 		Name:      name,
 		GoVersion: strings.TrimPrefix(runtime.Version(), "go"),
 	}
 
-	if err := generator.GenerateProject(cfg); err != nil {
+	if err := gene.GenerateProject(cfg); err != nil {
 		return err
 	}
 
