@@ -5,14 +5,10 @@ import (
 	"fmt"
 )
 
-var (
-	errCommandRequired = errors.New("command is required")
-)
-
 func Run(args []string) error {
 	if len(args) == 0 {
 		printUsage()
-		return errCommandRequired
+		return errors.New("command is required")
 	}
 
 	command := args[0]
