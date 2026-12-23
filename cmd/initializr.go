@@ -53,6 +53,11 @@ func runInit(args []string) error {
 		return err
 	}
 
+	if err := gene.TidyProject(cfg.Name); err != nil {
+		fmt.Printf("warning: %v\n", err)
+		fmt.Printf("run 'go mod tidy' manually inside %s\n", cfg.Name)
+	}
+
 	fmt.Printf("project %s successfully created\n", cfg.Name)
 	return nil
 }
