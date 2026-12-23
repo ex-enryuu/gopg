@@ -1,11 +1,12 @@
 package constants
 
+// folder permission code
 const (
 	FolderPermission = 0755
 	FilePermission   = 0644
 )
 
-// Error Message
+// whitelist database
 const (
-	MsgProjectNameRequired = "project name is required, example: crudgen init be-service name"
+	DatabasePostgres = "postgres"
 )
