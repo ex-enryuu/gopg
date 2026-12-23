@@ -1,9 +1,33 @@
 package main
 
 import (
-    "fmt"
+    "log/slog"
+    {{- if .Database}}
+    "os"
+    {{- end}}
+
+    {{- if .Database}}
+
+	"{{.Name}}/config"
+	"{{.Name}}/helper"
+    {{- else}}
+
+    "{{.Name}}/helper"
+    {{- end}}
 )
 
 func main() {
-    fmt.Println("ready to work with service {{.Name}}")
+    helper.InitEnv()
+
+    {{- if .Database}}
+
+    db, err := config.NewConnection()
+    if err != nil {
+        slog.Error("failed to connect database", "error", err)
+        os.Exit(1)
+    }
+    _ = db
+    {{- end}}
+
+    slog.Info("ready to work with service {{.Name}}")
 }

@@ -25,6 +25,12 @@ func GenerateProject(cfg model.ProjectConfig) error {
 		return err
 	}
 
+	if cfg.Database != "" {
+		if err := copyTemplateFolder("database", cfg.Name, cfg); err != nil {
+			return err
+		}
+	}
+
 	if err := copyEnvFile(cfg); err != nil {
 		return err
 	}
