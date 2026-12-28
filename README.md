@@ -60,7 +60,7 @@ be-example/
 |       ├── repository/
 |       └── service/
 ├── config/
-    └── database.go   (hanya dengan `--db`)
+|   └── database.go   (hanya dengan `--db`)
 ├── constants/
 ├── helper/
 ├── sql/              (hanya dengan `--db`)
@@ -91,7 +91,7 @@ be-example/
 | `model/` | struct untuk request dan response API |
 | `interfaces/` | interface untuk service dan repository |
 
-Project hasil generate bisa langsung di jalankan juga :
+Setelah project dibuat, `go mod tidy` dan `go fmt` dijalankan otomatis. Project hasil generate bisa langsung di jalankan juga :
 ```
 cd <nama-project>
 go run .
