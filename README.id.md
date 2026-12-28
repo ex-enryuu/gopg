@@ -1,5 +1,6 @@
 # gopg (go project generator)
 
+[English](README.md) | **Bahasa Indonesia**
 tool CLI sederhana untuk membuat kerangka project backend Go
 
 ## Instalasi
