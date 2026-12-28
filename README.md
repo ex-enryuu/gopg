@@ -19,6 +19,8 @@ go install
 `go install` menaruh program di folder bin milik Go (biasanya di `%USERPROFILE%\go\bin` di Windows), pastikan `PATH` folder nya sudah ada di Environment Variables
 
 ## Cara Pakai
+
+### Membuat project biasa
 Pindah ke folder tempat project ingin dibuat, lalu jalankan : 
 ```bash
 gopg init <nama-project>
@@ -28,20 +30,65 @@ Contoh :
 gopg init be-example
 ```
 
-## Project yang dihasilkan
+### Membuat project dengan database
+```bash
+gopg init <nama-project> --db postgres
+```
+Jangan lupa untuk mengisi koneksi database di `.env` sebelum menjalankan project. Database yang tersedia saat ini : 
+- postgres
 
+### Menambahkan module 
+Jalankan dari dalam folder project :
+```bash
+gopg add <module>
+```
+Contoh :
+```bash
+gopg add user
+```
+
+## Project yang dihasilkan
+### Struktur project
 ```
 be-example/
 ├── api/
+    └── user/        (hanya dengan `add`)
+        ├── controller/
+        ├── entity/
+        ├── interfaces/
+        ├── model/
+        ├── repository/
+        └── service/
 ├── config/
+    └── database.go   (hanya dengan `--db`)
 ├── constants/
 ├── helper/
-├── sql/
+├── sql/              (hanya dengan `--db`)
 ├── .env
 ├── .env.example
 ├── .gitignore
 ├── go.mod
 └── main.go
+```
+### Fungsi folder
+```init <nama-project> || init <nama-project> --db postgres
+| Folder | Fungsi |
+| --- | --- |
+| `api/` | tempat semua module, satu folder per fitur |
+| `config/` | menyiapkan infrastruktur, misalnya koneksi database |
+| `constants/` | nilai tetap yang dipakai di banyak tempat |
+| `helper/` | fungsi bantu yang dipakai di mana-mana, misalnya membaca `.env` |
+| `sql/` | skrip SQL seperti `CREATE TABLE` (hanya dengan `--db`) |
+```
+```add <nama module>
+| Folder | Fungsi |
+|---|---|
+| `controller/` | menerima request dan mengirim response |
+| `service/` | logika bisnis |
+| `repository/` | query ke database |
+| `entity/` | struct yang mewakili tabel database |
+| `model/` | struct untuk request dan response API |
+| `interfaces/` | interface untuk service dan repository |
 ```
 
 Project hasil generate bisa langsung di jalankan juga :
