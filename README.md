@@ -52,13 +52,13 @@ gopg add user
 ```
 be-example/
 ├── api/
-    └── user/        (hanya dengan `add`)
-        ├── controller/
-        ├── entity/
-        ├── interfaces/
-        ├── model/
-        ├── repository/
-        └── service/
+|   └── user/        (hanya dengan `add`)
+|       ├── controller/
+|       ├── entity/
+|       ├── interfaces/
+|       ├── model/
+|       ├── repository/
+|       └── service/
 ├── config/
     └── database.go   (hanya dengan `--db`)
 ├── constants/
