@@ -71,7 +71,8 @@ be-example/
 └── main.go
 ```
 ### Fungsi folder
-```init <nama-project> || init <nama-project> --db postgres
+
+#### init <nama-project> || init <nama-project> --db postgres
 | Folder | Fungsi |
 | --- | --- |
 | `api/` | tempat semua module, satu folder per fitur |
@@ -79,8 +80,8 @@ be-example/
 | `constants/` | nilai tetap yang dipakai di banyak tempat |
 | `helper/` | fungsi bantu yang dipakai di mana-mana, misalnya membaca `.env` |
 | `sql/` | skrip SQL seperti `CREATE TABLE` (hanya dengan `--db`) |
-```
-```add <nama module>
+
+#### add <nama module>
 | Folder | Fungsi |
 |---|---|
 | `controller/` | menerima request dan mengirim response |
@@ -89,7 +90,6 @@ be-example/
 | `entity/` | struct yang mewakili tabel database |
 | `model/` | struct untuk request dan response API |
 | `interfaces/` | interface untuk service dan repository |
-```
 
 Project hasil generate bisa langsung di jalankan juga :
 ```
